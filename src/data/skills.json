@@ -1,0 +1,30 @@
+[
+    {
+      "title": "React",
+      "imageSrc": "skills/react.png"
+    },
+    {
+      "title": "Express",
+      "imageSrc": "skills/express.png"
+    },
+    {
+      "title": "Flask",
+      "imageSrc": "skills/flask.svg"
+    },
+    {
+      "title": "MySQL",
+      "imageSrc": "skills/mysql.svg"
+    },
+    {
+      "title": "MongoDB",
+      "imageSrc": "skills/mongodb.svg"
+    },
+    {
+      "title": "Node",
+      "imageSrc": "skills/node.webp"
+    },
+    {
+      "title": "Figma",
+      "imageSrc": "skills/figma.png"
+    }
+  ]

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding ="UTF-8"?>
+<urlset schemaLocation="https://www.sitemap.org/schemas/sitemap/0.9">
+
+    <url>
+
+        <loc>App.tsx</loc>
+        <lastmod>2025-03-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>.5</priority>
+
+    </url>
+
+    <url>
+
+        <loc>About.tsx</loc>
+        <lastmod>2025-03-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>.5</priority>
+
+    </url>
+
+    <url>
+
+        <loc>Contact.tsx</loc>
+        <lastmod>2025-03-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>.5</priority>
+
+    </url>
+
+    <url>
+
+        <loc>Projects.tsx</loc>
+        <lastmod>2025-03-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>.8</priority>
+
+    </url>
+
+    <url>
+
+        <loc>Experience.tsx</loc>
+        <lastmod>2025-03-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>.5</priority>
+
+    </url>
+
+    <url>
+
+        <loc>Projects.tsx</loc>
+        <lastmod>2025-03-011</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>1</priority>
+
+    </url>
+
+</urlset>
