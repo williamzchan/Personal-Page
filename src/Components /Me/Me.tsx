@@ -1,5 +1,3 @@
-import React from "react";
-
 import styles from "./Me.module.css";
 import getImageUrl  from "../../utils.ts";
 
