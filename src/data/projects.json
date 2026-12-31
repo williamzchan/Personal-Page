@@ -8,12 +8,12 @@
       "source": "https://www.github.com"
     },
     {
-      "title": "Project B",
+      "title": "When and Where",
       "imageSrc": "projects/project.png",
-      "description": "This is a project made to learn the latest languages by building an app.",
+      "description": "A group planning web app.",
       "skills": ["React", "Express", "Node", "Sass"],
-      "demo": "https://www.example.com",
-      "source": "https://github.com/williamzchan/Personal-Page"
+      "demo": "https://when-and-where-three.vercel.app/",
+      "source": "https://github.com/williamzchan/When-and-Where"
     },
     {
       "title": "Project C",
